@@ -1,3 +1,30 @@
+
 body {
-    background-color: pink;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #222;
+}
+
+/* Navbar */
+.navbar {
+    height: 5rem;
+    background-color: white !important;
+}
+
+.fa-compass {
+    font-size: 2rem;
+    color: #fe424d;
+}
+
+.nav-link {
+    color: #222 !important;
+}
+
+.nav-link:hover {
+    color: #fe424d !important;
+}
+
+/* Main content */
+.container {
+    padding-top: 20px;
 }

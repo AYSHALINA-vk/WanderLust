@@ -1,6 +1,6 @@
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: "Plus J", sans-serif;
     background-color: #f8f9fa;
     color: #222;
 }
@@ -63,4 +63,57 @@ body {
     flex-wrap: wrap;
     justify-content: center;
     align-items: space-evenly;
+}
+
+.card {
+    border: 1px solid #dddddd !important;
+    border-radius: 1rem !important;
+    overflow: hidden;
+    background-color: white !important;
+    transition: 0.3s ease;
+    width: 100%;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transform: translateY(-3px);
+}
+
+/* Listing images */
+.card-img-top {
+    width: 100%;
+    height: 15rem;
+    object-fit: cover;
+}
+
+/* Card content */
+.card-body {
+    padding: 0.8rem !important;
+    background-color: white !important;
+}
+
+.card-text {
+    color: #222222;
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+/* Remove link underline */
+.listing-link {
+    text-decoration: none;
+    color: #222222;
+}
+
+.listing-link:hover {
+    color: #222222;
+}
+
+.card-img-overlay {
+    opacity: 0;
+}
+
+.card-img-overlay:hover {
+    opacity: 0.2;
+    transition: opacity 0.3s ease;
+    background-color: white;
 }

@@ -1,27 +1,52 @@
 <% layout('layouts/boilerplate') %>
-<body>
+<h3>Create New Listing </h3>
+<div class="row">
+    <div class="col-8 offset-2" >
+
     <form method = "POST" action = "/listings">
-        <label for="title">Title:</label>
-        <input type="text" name="listing[title]" id="title" required placeholder="Enter title"><br><br>
+        <div >
+            <label for="title" class="form-label">Title:</label>
+            <input type="text" name="listing[title]" id="title" required placeholder="Add a catchy title" class="form-control"><br><br>
 
-        <label for="description">Description:</label>
-        <textarea name="listing[description]" id="description" required placeholder="Enter description"></textarea><br><br>
+        </div>
 
-        <label for="price">Price:</label>
-        <input type="number" name="listing[price]" id="price" required placeholder="Enter price"><br><br>
+        <div>
+            <label for="description" class="form-label">Description:</label>
+            <textarea name="listing[description]" id="description" required placeholder="Enter description" class="form-control"></textarea><br><br>
+        </div>   
+        
+        <div class="row">
+            <div class="col-md-4">
+            <label for="price" class="form-label">Price:</label>
+            <input type="number" name="listing[price]" id="price" required placeholder="Enter price" class="form-control"><br><br>
 
-        <label for="location">Location:</label>
-        <input type="text" name="listing[location]" id="location" required placeholder="Enter location"><br><br>
+            </div>
+            <div class="col-md-8">
+            <label for="country" class="form-label">Country:</label>
+            <input type="text" name="listing[country]" id="country" required placeholder="Enter country" class="form-control"><br><br>
+        </div>
 
-        <label for="image">Image URL:</label>
-        <input type="text" name="listing[image][url]" id="image"  placeholder="Enter image URL"><br><br>
+        </div>
+        
+       
 
-        <label for="country">Country:</label>
-        <input type="text" name="listing[country]" id="country" required placeholder="Enter country"><br><br>
+        <div>
+            <label for="location" class="form-label">Location:</label>
+            <input type="text" name="listing[location]" id="location" required placeholder="Enter location" class="form-control"><br><br>
+        </div>
 
-        <button type="submit">Create Listing</button>
+        <div>
+            <label for="image" class="form-label">Image URL:</label>
+            <input type="text" name="listing[image][url]" id="image"  placeholder="Enter image URL" class="form-control"><br><br>
+        </div>
+
+        
+
+        <button type="submit" class = "btn btn-dark add-btn">Create Listing</button>
 
     </form>
     
-</body>
+</div>
+</div>    
+
 </html>
